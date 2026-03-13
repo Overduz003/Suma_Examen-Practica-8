@@ -13,3 +13,8 @@ Pruebas de simulacion
 RTL Viewer
 
 <img width="1914" height="597" alt="image" src="https://github.com/user-attachments/assets/b6494d24-3792-440f-a357-727f06ca0c21" />
+
+Video
+
+https://github.com/user-attachments/assets/f6f07430-76ff-4efe-b122-45ce0909c50a
+
